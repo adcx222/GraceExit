@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graceexit"
+version = "4.0.0"
+description = "Zero-dependency Windows game timer and graceful exit guard (Python stdlib + Win32 API)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["windows", "game-timer", "win32", "tkinter", "tray", "zero-dependency"]
+
+[project.scripts]
+graceexit = "graceexit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["graceexit*"]

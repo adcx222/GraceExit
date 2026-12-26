@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local runtime config, data, logs, binaries
+games.json
+game_timer.log
+state.json
+stats.json
+*.exe
+*.tmp
+*.bak-*
+
+# Test artifacts
+dummy_game.exe
+ui_*.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

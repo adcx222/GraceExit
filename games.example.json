@@ -1,0 +1,12 @@
+{
+  "games": [],
+  "warn_before_seconds": 300,
+  "kill_mode": "graceful_then_force",
+  "grace_seconds": 5,
+  "alert_lock_seconds": 15,
+  "postpone_per_day": 2,
+  "postpone_minutes": 5,
+  "daily_limit_minutes": 0,
+  "watch_enabled": false,
+  "start_minimized": false
+}
